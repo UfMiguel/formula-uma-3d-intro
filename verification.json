@@ -1,0 +1,74 @@
+{
+  "alpha_movie": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "prores",
+        "profile": "4444",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuva444p12le",
+        "r_frame_rate": "60/1",
+        "nb_read_frames": "150"
+      }
+    ],
+    "format": {
+      "duration": "2.500000",
+      "size": "181782595"
+    }
+  },
+  "preview": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "High",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "60/1",
+        "nb_read_frames": "150"
+      }
+    ],
+    "format": {
+      "duration": "2.500000",
+      "size": "1411691"
+    }
+  },
+  "decoded_alpha_extrema_by_frame": {
+    "1": [
+      255,
+      255
+    ],
+    "50": [
+      255,
+      255
+    ],
+    "104": [
+      255,
+      255
+    ],
+    "111": [
+      255,
+      255
+    ],
+    "121": [
+      15,
+      255
+    ],
+    "125": [
+      0,
+      255
+    ],
+    "135": [
+      0,
+      0
+    ],
+    "150": [
+      0,
+      0
+    ]
+  }
+}
